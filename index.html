@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Simon Says</h1>
+    <div class="game-info">
+        <p>Level: <span id="level-display">0</span></p>
+    </div>
+    <div class="game-container">
+        <button class="simon-button" id="green">🎹</button>
+        <button class="simon-button" id="red">🎸</button>
+        <button class="simon-button" id="yellow">🎺</button>
+        <button class="simon-button" id="blue">🥁</button>
+    </div>
+    <div class="modal-container show" id="menu-modal">
+    <div class="modal-content">
+        <h2 id="modal-title">Welcome to Simon Says!</h2>
+
+        <p id="modal-message">Choose your difficulty!</p>
+
+        <div class="high-scores">
+            <p>
+                <b>Normal Mode High Score:</b>
+                <span id="normal-high-score">0</span>
+            </p>
+
+            <p>
+                <b>Hard Mode High Score:</b>
+                <span id="hard-high-score">0</span>
+            </p>
+        </div>
+
+        <div class="modal-buttons">
+            <button id="normal-btn">Normal Mode</button>
+            <button id="hard-btn">Hard Mode</button>
+        </div>
+    </div>
+</div>
+    <p id="success-message" class="hidden">Nice!</p>
+    <script src="app.js"></script>
+</body>
+</html>
